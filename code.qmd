@@ -65,4 +65,13 @@ You can create publication ready, APA-style tables with this package in just a f
 
 Offers a wealth of free resources that explain both the statistical concepts and code for a variety of methods. 
 :::
+::: 
+
+### Helpful Papers
+::: {.exp-card .accent-3}
+### [Evaluating the Fit of Structural Equation Models: Tests of Significance and Descriptive Goodness-of-Fit Measures](https://www.stats.ox.ac.uk/~snijders/mpr_Schermelleh.pdf)
+
+My go-to reference for fit statistics and criteria for confirmatory factor analysis. 
+
 :::
+::: 
