@@ -1,7 +1,7 @@
 project:
   type: website
   resources: # add any files that users should be able to download
-    - ../files/cv.pdf
+    - files/cv.pdf
 
 website:
   title: "Jane Stephenson" # website title, this is what's displayed on the top

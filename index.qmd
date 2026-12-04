@@ -6,7 +6,7 @@ about:
     image-width: 10em
     links: # Here we can add links that appear as buttons on the landing page
         - icon: CV # find other icons at https://icons.getbootstrap.com/icons/category/brand/
-          href: files/cv.pdf
+          href: https://janestephenson.github.io/jane-website/files/cv.pdf
           text: CV
         - href: https://scholar.google.com/citations?user=xtpnvVEAAAAJ&hl=en
           text: Google Scholar
